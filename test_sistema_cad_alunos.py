@@ -19,7 +19,7 @@ class TesteSistema(unittest.TestCase):
         
     def test_passou(self):
         resultado = cadastrarAluno("Guilherme", 22, 10) # chama a função com nome, idade e nota válida pra passar
-        self.assertEqual(resultado, "Aluno aprovado")
+        self.assertEqual(resultado, "Aluno aprovado!")
 
 if __name__ == '__main__':
     unittest.main()
